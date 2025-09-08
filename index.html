@@ -1,0 +1,154 @@
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Website Light Mode</title>
+  <style>
+    body {
+      margin: 2px;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: #FDFEFE;
+      color: #2C3E50;
+    }
+
+    .container {
+      display: grid;
+      grid-template-areas:
+        "header"
+        "nav"
+        "content"
+        "footer";
+      grid-template-rows: auto auto 1fr auto;
+      height: 120vh;
+    }
+
+    header {
+      grid-area: header;
+      width: 100%;
+    }
+
+    nav {
+      grid-area: nav;
+      background: #F9F9F9;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #D5DBDB;
+    }
+
+    nav legend {
+      color: #3498DB;
+      font-weight: bold;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    nav ul li {
+      margin: 5px 0;
+    }
+
+    nav ul li a {
+      color: #2C3E50;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      color: #E67E22;
+    }
+
+    .content {
+      grid-area: content;
+      display: grid;
+      grid-template-columns: 20% 60% 20%;
+      grid-template-areas: "aside main aside2";
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    aside, main, .aside2 {
+      background: #F9F9F9;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #D5DBDB;
+    }
+
+    fieldset {
+      border: 1px solid #D5DBDB;
+      border-radius: 6px;
+      color: #2C3E50;
+    }
+
+    legend {
+      color: #3498DB;
+      font-weight: bold;
+    }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      border-radius: 6px;
+      background: #FFFFFF;
+    }
+
+    footer {
+      grid-area: footer;
+      background: #F9F9F9;
+      color: #2C3E50;
+      padding: 10px;
+      text-align: center;
+      margin-top: 10px;
+      border-radius: 8px;
+      border-top: 1px solid #D5DBDB;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+        <fieldset>
+          <h1>Tugas Pertemuan 3 - Desain Web Fullstack</h1>
+          <p>Restu Cipta Hadi Kusuma</p>
+        </fieldset>
+      </header>
+
+    <nav>
+      <fieldset>
+        <legend>Menu Navigasi</legend>
+        <ul>
+          <li><a href="home.html" target="mainFrame">Home</a></li>
+          <li><a href="study.html" target="mainFrame">MyStudy</a></li>
+          <li><a href="gallery.html" target="mainFrame">Gallery</a></li>
+        </ul>
+      </fieldset>
+    </nav>
+
+    <div class="content">
+      <aside>
+        <fieldset>
+            <legend>Link Sosmed Teman</legend>
+          <iframe src="left.html" frameborder="0"></iframe>
+        </fieldset>
+      </aside>
+
+      <main>
+        <iframe name="mainFrame" src="home.html"></iframe>
+      </main>
+
+      <div class="aside2">
+        <fieldset>
+          <legend>Materi Fullstack</legend>
+          <iframe src="right.html" frameborder="0"></iframe>
+        </fieldset>
+      </div>
+    </div>
+
+    <footer>
+      <p>Restu Cipta Hadi Kusuma - 2025</p>
+    </footer>
+  </div>
+</body>
+</html>
